@@ -1,5 +1,3 @@
-# Developer Guide
-
 Guide for developers who want to contribute to or extend the Advanced Image Labeling Tool.
 
 ## Architecture Overview

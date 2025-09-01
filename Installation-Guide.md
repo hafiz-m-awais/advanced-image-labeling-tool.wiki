@@ -5,7 +5,7 @@ This guide will help you install and set up the Advanced Image Labeling Tool on 
 ## Option 1: Installer (Recommended)
 
 ### Download
-1. Go to the [[Releases page](https://github.com/hafiz-m-awais/advanced-image-labeling-tool/releases)](https://github.com/hafiz-m-awais/advanced-image-labeling-tool/releases)
+1. Go to the [Releases page](https://github.com/hafiz-m-awais/advanced-image-labeling-tool/releases)(https://github.com/hafiz-m-awais/advanced-image-labeling-tool/releases)
 2. Download the latest `Image_Labeling_Tool_Setup.exe`
 
 ### Installation

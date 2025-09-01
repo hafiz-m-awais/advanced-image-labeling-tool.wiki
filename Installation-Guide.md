@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide will help you install and set up the Advanced Image Labeling Tool on your system.
 
 ## Option 1: Installer (Recommended)
